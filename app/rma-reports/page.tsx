@@ -37,7 +37,6 @@ export default function RMAReports() {
       {/* Charts & Analytics */}
       <RMACharts />
 
-      {/* RMA Table */}
       <RMATable statusFilter={filterStatus} searchQuery={searchQuery} />
     </div>
   );
