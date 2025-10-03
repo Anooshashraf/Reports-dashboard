@@ -1,0 +1,10 @@
+export default function ISRReports() {
+  return (
+    <div className="p-6">
+      <h1 className="text-3xl font-bold text-gray-800 mb-6">ISR Reports</h1>
+      <div className="bg-white p-6 rounded-lg shadow">
+        <p>ISR Reports content coming soon...</p>
+      </div>
+    </div>
+  );
+}
